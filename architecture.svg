@@ -1,0 +1,55 @@
+<svg width="800" height="400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .container { fill: #e1f5fe; stroke: #01579b; stroke-width: 2; }
+      .network { fill: #f3e5f5; stroke: #4a148c; stroke-width: 2; }
+      .api { fill: #e8f5e8; stroke: #1b5e20; stroke-width: 2; }
+      .text { font-family: Arial, sans-serif; font-size: 12px; text-anchor: middle; }
+      .title { font-family: Arial, sans-serif; font-size: 16px; font-weight: bold; text-anchor: middle; }
+      .arrow { fill: none; stroke: #666; stroke-width: 2; marker-end: url(#arrowhead); }
+      <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+        <polygon points="0 0, 10 3.5, 0 7" fill="#666" />
+      </marker>
+    </style>
+  </defs>
+
+  <!-- Title -->
+  <text x="400" y="30" class="title">Podman LibP2P Lab Architecture</text>
+
+  <!-- Podman Network -->
+  <rect x="50" y="60" width="700" height="280" rx="10" class="network" />
+  <text x="400" y="85" class="text">Podman Network (dev-net)</text>
+
+  <!-- Node1 Container -->
+  <rect x="100" y="120" width="150" height="100" rx="5" class="container" />
+  <text x="175" y="145" class="text">Node1 Container</text>
+  <text x="175" y="165" class="text">LibP2P Host</text>
+  <text x="175" y="185" class="text">Peer ID: ...</text>
+  <text x="175" y="205" class="text">Multiaddr: ...</text>
+
+  <!-- Node2 Container -->
+  <rect x="550" y="120" width="150" height="100" rx="5" class="container" />
+  <text x="625" y="145" class="text">Node2 Container</text>
+  <text x="625" y="165" class="text">LibP2P Host</text>
+  <text x="625" y="185" class="text">Peer ID: ...</text>
+  <text x="625" y="205" class="text">Multiaddr: ...</text>
+
+  <!-- API Server -->
+  <rect x="325" y="250" width="150" height="60" rx="5" class="api" />
+  <text x="400" y="275" class="text">API Server</text>
+  <text x="400" y="295" class="text">Port 8080</text>
+
+  <!-- Connections -->
+  <line x1="250" y1="170" x2="550" y2="170" class="arrow" />
+  <text x="400" y="155" class="text">LibP2P Peer Discovery</text>
+
+  <line x1="175" y1="220" x2="400" y2="250" class="arrow" />
+  <text x="287" y="240" class="text">Monitoring</text>
+
+  <line x1="625" y1="220" x2="475" y2="250" class="arrow" />
+  <text x="550" y="240" class="text">Monitoring</text>
+
+  <!-- Host System -->
+  <rect x="0" y="350" width="800" height="40" fill="#f5f5f5" stroke="#333" stroke-width="1" />
+  <text x="400" y="375" class="text">Host System (Linux with Podman)</text>
+</svg>

@@ -1,0 +1,7 @@
+{
+  "node": "node1",
+  "port": 4001,
+  "protocol": "libp2p",
+  "security": "noise",
+  "peerDiscovery": true
+}
